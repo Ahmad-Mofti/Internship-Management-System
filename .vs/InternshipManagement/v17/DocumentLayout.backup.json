@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|c:\\users\\ahmad\\source\\repos\\internshipmanagement\\internshipmanagement\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\evaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\evaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\evaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\evaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\companyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\companyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\requestinternshipform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\requestinternshipform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\requestinternshipform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\requestinternshipform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\finalevaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\finalevaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\finalevaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\finalevaluationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\registercompanyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\registercompanyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\registercompanyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\registercompanyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\companyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\companyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\supervisorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\supervisorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\supervisorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\supervisorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\coordinatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\coordinatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\internshipmanagement\\coordinatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383F0C6F-AC91-4E1B-BD15-D2B552CFD086}|InternshipManagement\\InternshipManagement.csproj|solutionrelative:internshipmanagement\\coordinatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterCompanyForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RegisterCompanyForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\RegisterCompanyForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RegisterCompanyForm.cs",
+              "RelativeToolTip": "InternshipManagement\\RegisterCompanyForm.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:38:34.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterCompanyForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RegisterCompanyForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\RegisterCompanyForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RegisterCompanyForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\RegisterCompanyForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:38:33.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FinalEvaluationForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\FinalEvaluationForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\FinalEvaluationForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\FinalEvaluationForm.cs",
+              "RelativeToolTip": "InternshipManagement\\FinalEvaluationForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:11:59.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FinalEvaluationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\FinalEvaluationForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\FinalEvaluationForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\FinalEvaluationForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\FinalEvaluationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:06:02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RequestInternshipForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RequestInternshipForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\RequestInternshipForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RequestInternshipForm.cs",
+              "RelativeToolTip": "InternshipManagement\\RequestInternshipForm.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T23:16:15.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequestInternshipForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RequestInternshipForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\RequestInternshipForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\RequestInternshipForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\RequestInternshipForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T23:16:13.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EvaluationForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\EvaluationForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\EvaluationForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\EvaluationForm.cs",
+              "RelativeToolTip": "InternshipManagement\\EvaluationForm.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T22:22:57.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EvaluationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\EvaluationForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\EvaluationForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\EvaluationForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\EvaluationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T22:22:53.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompanyForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CompanyForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\CompanyForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CompanyForm.cs",
+              "RelativeToolTip": "InternshipManagement\\CompanyForm.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwEQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:44:01.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CompanyForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CompanyForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\CompanyForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CompanyForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\CompanyForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:40:54.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SupervisorForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\SupervisorForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\SupervisorForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\SupervisorForm.cs",
+              "RelativeToolTip": "InternshipManagement\\SupervisorForm.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:43:53.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SupervisorForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\SupervisorForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\SupervisorForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\SupervisorForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\SupervisorForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:39:57.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CoordinatorForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CoordinatorForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\CoordinatorForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CoordinatorForm.cs",
+              "RelativeToolTip": "InternshipManagement\\CoordinatorForm.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwBUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:41:52.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CoordinatorForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CoordinatorForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\CoordinatorForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\CoordinatorForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\CoordinatorForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T21:41:26.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\StudentForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\StudentForm.cs",
+              "RelativeToolTip": "InternshipManagement\\StudentForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T19:27:14.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\StudentForm.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\StudentForm.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\StudentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T19:27:07.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\Form1.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\Form1.cs",
+              "RelativeToolTip": "InternshipManagement\\Form1.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAAGkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:31:07.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\Form1.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\Form1.cs [Design]",
+              "RelativeToolTip": "InternshipManagement\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T15:08:27.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\DbHelper.cs",
+              "RelativeDocumentMoniker": "InternshipManagement\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\Ahmad\\source\\repos\\InternshipManagement\\InternshipManagement\\DbHelper.cs",
+              "RelativeToolTip": "InternshipManagement\\DbHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T20:15:51.052Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
